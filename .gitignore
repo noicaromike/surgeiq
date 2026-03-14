@@ -1,0 +1,13 @@
+# Dependencies & environment
+.env
+.env.local
+
+# XAMPP / IDE artifacts
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store
+
+# Temp fix files
+public/fix_password.php
